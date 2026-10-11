@@ -61,8 +61,7 @@ The **21 skilled stocks** identified in-sample are combined into an equal-weight
 ## Requirements
 
 ```bash
-pip install numpy pandas matplotlib seaborn yfinance fmfinance quantstats \
-            statsmodels scipy openpyxl
+pip install -r requirements.txt
 ```
 
 Python 3.9+ recommended. Run in Jupyter Notebook or JupyterLab.

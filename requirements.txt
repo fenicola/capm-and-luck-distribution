@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+statsmodels
+yfinance
+quantstats
+PyPortfolioOpt
+plotly
+ipywidgets
+beautifulsoup4
+requests
+openpyxl
+ipython
+fmfinance @ https://github.com/FraMedda/fmfinance/archive/refs/heads/main.zip
