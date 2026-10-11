@@ -39,6 +39,9 @@ The analysis is then repeated across **three sub-periods** to study how the beta
 
 A **panel regression with time dummies** is used to formally test whether the slope of the SML differs significantly across periods.
 
+![Estimated vs theoretical Security Market Line on the STOXX 600 sample, 2017–2025.](images/security_market_line.png)
+*Estimated vs theoretical Security Market Line on the STOXX 600 sample, 2017–2025.*
+
 ---
 
 ## Notebook 2.2 — Luck Distribution Bootstrap (NASDAQ)
@@ -55,6 +58,9 @@ A stock is classified as **skilled** only if its real t-alpha exceeds the 95th p
 
 ### Portfolio Construction and Out-of-Sample Evaluation
 The **21 skilled stocks** identified in-sample are combined into an equal-weight portfolio. Performance is evaluated out-of-sample (2023–2025) against the NASDAQ Composite benchmark, using an **annual walk-forward rebalancing** scheme with a 6-year rolling estimation window.
+
+![Cumulative excess returns 2023–2025: equal-weight portfolio of skilled stocks vs NASDAQ Composite.](images/skilled_portfolio_vs_nasdaq.png)
+*Cumulative excess returns 2023–2025: equal-weight portfolio of skilled stocks vs NASDAQ Composite.*
 
 ---
 
